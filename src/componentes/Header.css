@@ -1,0 +1,94 @@
+.hd-site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: var(--bg-capa);
+    border-bottom: 2px solid #262626;
+}
+
+.hd-logo {
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: var(--blanco-resalte);
+}
+
+.hd-logo span {
+    color: var(--rojo-motor);
+}
+
+.hd-site-nav a {
+    color: var(--plomo-texto);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.hd-site-nav a:hover {
+    color: var(--rojo-motor);
+}
+
+.hd-auth-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.hd-user-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 15px;
+}
+
+.hd-user-name {
+    color: var(--rojo-motor);
+    font-weight: bold;
+}
+
+.hd-btn-link {
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    padding: 8px 16px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.hd-btn-primary {
+    background-color: var(--rojo-motor);
+    color: white !important;
+}
+
+.hd-btn-primary:hover {
+    background-color: #b80710;
+}
+
+.hd-btn-secondary {
+    background-color: transparent;
+    color: var(--blanco-resalte) !important;
+    border: 1px solid var(--plomo-texto);
+}
+
+.hd-btn-secondary:hover {
+    border-color: var(--rojo-motor);
+    color: var(--rojo-motor) !important;
+}
+
+.hd-btn-logout {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.hd-btn-logout:hover {
+    background-color: var(--rojo-motor);
+}

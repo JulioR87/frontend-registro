@@ -1,0 +1,97 @@
+.pr-hero-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.pr-hero-section h1 {
+    font-size: 42px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    color: var(--blanco-resalte);
+}
+
+.pr-hero-section p {
+    color: var(--plomo-texto);
+    font-size: 16px;
+}
+
+.pr-car-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.pr-car-card {
+    background-color: var(--bg-capa);
+    border: 1px solid #222;
+    padding: 25px;
+    border-radius: 6px;
+    position: relative;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.pr-car-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--rojo-motor);
+}
+
+.pr-card-badge {
+    display: inline-block;
+    font-size: 11px;
+    text-transform: uppercase;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.pr-badge-red {
+    background-color: rgba(229, 9, 20, 0.2);
+    color: var(--rojo-motor);
+}
+
+.pr-badge-grey {
+    background-color: #333;
+    color: #ddd;
+}
+
+.pr-badge-dark {
+    background-color: #000;
+    color: #aaa;
+}
+
+.pr-car-card h3 {
+    margin: 0 0 10px 0;
+    font-size: 22px;
+    color: var(--blanco-resalte);
+}
+
+.pr-car-card p {
+    color: var(--plomo-texto);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.pr-car-footer-text {
+    font-size: 12px;
+    color: var(--rojo-motor);
+    font-weight: bold;
+    display: block;
+    margin-top: 15px;
+}
+
+.pr-fade-in {
+    animation: prFetchFade ease 0.6s;
+}
+
+@keyframes prFetchFade {
+    0% {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

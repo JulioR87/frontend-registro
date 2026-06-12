@@ -1,0 +1,35 @@
+.eq-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--bg-capa);
+    border-radius: 6px;
+    border: 1px solid #222;
+}
+
+.eq-container h2 {
+    color: var(--blanco-resalte);
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.eq-container p {
+    color: var(--plomo-texto);
+    line-height: 1.6;
+}
+
+.eq-fade-in {
+    animation: eqFade ease 0.6s;
+}
+
+@keyframes eqFade {
+    0% {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

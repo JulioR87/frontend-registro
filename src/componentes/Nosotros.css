@@ -1,0 +1,35 @@
+.ns-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--bg-capa);
+    border-radius: 6px;
+    border: 1px solid #222;
+}
+
+.ns-container h2 {
+    color: var(--rojo-motor);
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.ns-container p {
+    color: var(--plomo-texto);
+    line-height: 1.6;
+}
+
+.ns-fade-in {
+    animation: nsFade ease 0.6s;
+}
+
+@keyframes nsFade {
+    0% {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
